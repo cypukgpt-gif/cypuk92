@@ -18,7 +18,7 @@ mkdir -p "$OUT"
 whisper "$VIDEO" \
   --language Russian \
   --model large-v3 \
-  --output_format srt,txt,json \
+  --output_format all \
   --output_dir "$OUT"
 
 echo "Готово: $OUT"
