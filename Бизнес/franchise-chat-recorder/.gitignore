@@ -1,0 +1,16 @@
+.from
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+data/*
+!data/.gitkeep
+media/*
+!media/.gitkeep
+exports/
+*.sqlite3
+.pytest_cache/
+.mypy_cache/
+.DS_Store
