@@ -1,0 +1,13 @@
+services:
+  recorder:
+    build: .
+    container_name: franchise-chat-recorder
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "${PORT:-8080}:8080"
+    volumes:
+      - ./data:/app/data
+      - ./media:/app/media
+      - ./exports:/app/exports

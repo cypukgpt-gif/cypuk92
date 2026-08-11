@@ -1,0 +1,1 @@
+# Franchise chat recorder package
